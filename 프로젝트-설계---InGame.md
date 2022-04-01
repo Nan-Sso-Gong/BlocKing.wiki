@@ -20,3 +20,5 @@ InGame에 필요한 스크립트와 해당 스크립트들의 상호작용을 �
 ### Manager
 - GameManager, BoardManager, InGameUIManager 등이 있습니다.
 - 각각 게임진행/보드현황/인터페이스 를 관리합니다.
+
+![image](https://user-images.githubusercontent.com/77562357/161221150-5da4c2b6-3526-4bef-87ef-10e85fbd59ee.png)
